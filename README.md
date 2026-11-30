@@ -19,26 +19,26 @@ https://zake1god.github.io/nusuk-keys/
 - Search questions and answers within the selected category, with 20 answer cards per page and one-click answer copying.
 - Read an informative FAQ adapted from the Nusuk app’s Help → Support Center section, beginning with a clear unofficial-project notice.
 - Official customer care contacts shown in the app, including phone, email, and social support channels.
-- A searchable official winner directory covering the first 28 published daily results.
+- A searchable official winner directory covering the first 29 published daily results.
 - Winner pagination with no more than five daily result cards per page.
-- Filter the directory by prize to see 28 Umrah winners or 280 Zamzam winners.
+- Filter the directory by prize to see 29 Umrah winners or 290 Zamzam winners.
 - Country flags and Latin transliterations for Arabic-script Umrah winner names.
 - A clear notice that the complete campaign runs for 50 days.
 - SociaBuzz and Ko-fi support links in both the header and page body.
 - A visible link back to this public repository for transparency.
 
-Winner names are preserved as published by Nusuk. The current directory contains 308 names announced through November 28, 2026.
+Winner names are preserved as published by Nusuk. The current directory contains 319 names announced through November 29, 2026.
 
 ## Initial sources
 
-- November 28 Umrah announcement and source of the current keys. [Official Instagram post](https://www.instagram.com/p/DgSWF06l1wt/?hl=en)
-- November 28 Zamzam winners. [Official Instagram announcement](https://www.instagram.com/p/DgSyYoiCUYo/?hl=en)
+- November 29 Umrah announcement and source of the current keys. [Official Instagram post](https://www.instagram.com/p/DgU9cbwn9Op/?hl=en)
+- November 29 Zamzam winners. [Official Instagram announcement](https://www.instagram.com/p/DgVWdApnGj2/?hl=en)
 - Official Umrah results: the Winners screen in the Nusuk app.
 - Official `@mynusuk` Instagram account and winner announcements: https://www.instagram.com/mynusuk/?hl=en
 - Application link from the caption: https://nusuk.go.link/winners
 - Official Nusuk website: https://www.nusuk.sa/
 
-The November 29, 2026 directory contains **5,329 unique keys** from the November 28 Umrah post. The latest full scan read **7,422 top-level comments** and found **5,328 unique keys**. An earlier popular-comment capture supplied one additional key. Deduplication preserves letter case.
+The November 30, 2026 directory contains **6,225 unique keys** from the November 29 Umrah post. The latest full scan read **9,241 top-level comments** and found **6,225 unique keys**. Deduplication preserves letter case.
 
 ## Updating keys
 
