@@ -1,7 +1,70 @@
-// Official Nusuk winner announcements published through December 1, 2026.
+// Official Nusuk winner announcements published through December 4, 2026.
 // Names are preserved as published by @mynusuk. A third Umrah field, when
 // present, is a Latin transliteration of an official Arabic-script name.
 window.NUSUK_WINNERS = Object.freeze([
+  {
+    day: 34,
+    date: "Friday 4 December",
+    umrah: ["عفاف خالد حسين قرقوده", "Jordan", "Afaf Khaled Hussein Qarqouda"],
+    zamzam: [
+      "بشرى محمد محفوظ الرشيدي",
+      "ضياء محمد محمد محمد",
+      "أسماء مقاط سمران الرويلي",
+      "XIN NIU",
+      "رانيا شوبيكي شعبان الشوبكي",
+      "ABU ZAFAR AWAIS SARDAR",
+      "SHAIK MAHABOOB BASHA",
+      "أحمد صادق محمد حسانين",
+      "تسنيم مامون البشري",
+      "هدير سعد صدرالدين خميس",
+    ],
+    sources: {
+      umrah: "https://www.instagram.com/p/Dgh8-eYDfN8/?hl=en",
+      zamzam: "https://www.instagram.com/p/DgiSIdcDZH-/?hl=en",
+    },
+  },
+  {
+    day: 33,
+    date: "Thursday 3 December",
+    umrah: ["علاء عبدالوهاب الزبيدي", "Tunisia", "Alaa Abdelwahab Al-Zubaidi"],
+    zamzam: [
+      "سونا حامد عواد كايد",
+      "مصطفى مصباح راشد",
+      "علي محمد عبدالله الشمراني",
+      "سامي مصطفى محمد احمد",
+      "عماد جعاوص ابو المجد عباس",
+      "ARSHAD KHAN AWAL",
+      "AHMED ALI NASEER",
+      "SAJIDA MUSTAFA MADNI",
+      "MUHAMMAD USAMA HAFIZ",
+      "ABDULHAMEED SALEEM",
+    ],
+    sources: {
+      umrah: "https://www.instagram.com/p/DgfOi8Sjeqc/?hl=en",
+      zamzam: "https://www.instagram.com/p/Dgft3XDDQWA/?hl=en",
+    },
+  },
+  {
+    day: 32,
+    date: "Wednesday 2 December",
+    umrah: ["الهام محمد عبدالحكم سليمان", "Egypt", "Elham Mohamed Abdelhakim Soliman"],
+    zamzam: [
+      "FAZLUL KADER",
+      "عبدالله محسن كرامه المنهالي",
+      "AVESH GANODWALA",
+      "AARIF JAMAL",
+      "صالحة دغيم عبيد الحربي",
+      "MUHAMMAD SHAHBAZ ABID",
+      "WAQAS USMAN BHATTI",
+      "منى عثمان سعيد باموسى",
+      "شحاته شحاته علي شحاته",
+      "أضواء عبداللطيف عبدالرحمن الحايك",
+    ],
+    sources: {
+      umrah: "https://www.instagram.com/p/DgcpzhzDZwM/?hl=en",
+      zamzam: "https://www.instagram.com/p/DgdJL5yDWhM/?hl=en",
+    },
+  },
   {
     day: 31,
     date: "Tuesday 1 December",
