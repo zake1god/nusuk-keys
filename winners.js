@@ -1,7 +1,28 @@
-// Official Nusuk winner announcements published through December 4, 2026.
+// Official Nusuk winner announcements published through December 5, 2026.
 // Names are preserved as published by @mynusuk. A third Umrah field, when
 // present, is a Latin transliteration of an official Arabic-script name.
 window.NUSUK_WINNERS = Object.freeze([
+  {
+    day: 35,
+    date: "Saturday 5 December",
+    umrah: ["خالد جلال أحمد البسيوني", "Egypt", "Khaled Galal Ahmed El-Bassiouni"],
+    zamzam: [
+      "RIZA GUL ECYUZ",
+      "زايد علي عبده الحسيني",
+      "نجم الله مصطفى سعيد",
+      "محمد علي محمد عبدالوهاب",
+      "محمد يحيى الجابري",
+      "ABDUL SATTAR VALKI",
+      "MUHAMMED BATHERY",
+      "MUHAMMAD ADEEL AZAM",
+      "أمجد عبدالحكيم الدبعي",
+      "FIDA HUSSAIN ALI GUL",
+    ],
+    sources: {
+      umrah: "https://www.instagram.com/p/DgkXUayjEPW/?hl=en",
+      zamzam: "https://www.instagram.com/p/Dgk0-J8DALK/?hl=en",
+    },
+  },
   {
     day: 34,
     date: "Friday 4 December",
