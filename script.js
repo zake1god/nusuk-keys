@@ -404,6 +404,7 @@ function createWinnerDayCard(day) {
   const showUmrah = winnerFilter !== "zamzam";
   const showZamzam = winnerFilter !== "umrah";
   const hasUmrahWinner = Array.isArray(day.umrah) && day.umrah.length >= 2;
+  const hasZamzamWinners = Array.isArray(day.zamzam) && day.zamzam.length > 0;
   const [officialName, country, latinName] = hasUmrahWinner ? day.umrah : ["", "", ""];
   const countryCode = COUNTRY_CODES[country];
   const flagMarkup = countryCode
@@ -435,16 +436,24 @@ function createWinnerDayCard(day) {
       `
       : "";
 
-  const zamzamSection = showZamzam
+  const zamzamSection = showZamzam && hasZamzamWinners
     ? `
       <section class="winner-day-card__zamzam" aria-label="Zamzam winners">
-        <p class="winner-card-label">Zamzam winners <span>10 names</span></p>
+        <p class="winner-card-label">Zamzam winners <span>${day.zamzam.length} names</span></p>
         <ol>
           ${day.zamzam.map((name) => `<li><span dir="auto">${escapeHtml(name)}</span></li>`).join("")}
         </ol>
       </section>
     `
-    : "";
+    : showZamzam
+      ? `
+        <section class="winner-day-card__zamzam" aria-label="Zamzam winner status">
+          <p class="winner-card-label">Zamzam winners</p>
+          <h3>${escapeHtml(day.zamzamStatus || "Pending official announcement")}</h3>
+          <p class="winner-country">Not yet published by @mynusuk.</p>
+        </section>
+      `
+      : "";
 
   const sourceLinks = day.sources
     ? Object.entries(day.sources)
@@ -455,7 +464,7 @@ function createWinnerDayCard(day) {
   article.innerHTML = `
     <header class="winner-day-card__header">
       <span>Day ${day.day}</span>
-      <time datetime="2026-11-${String(day.day).padStart(2, "0")}">${escapeHtml(day.date)}, 2026</time>
+      <time datetime="${new Date(Date.UTC(2026, 10, day.day)).toISOString().slice(0, 10)}">${escapeHtml(day.date)}, 2026</time>
     </header>
     <div class="winner-day-card__content ${showUmrah && showZamzam ? "" : "is-single"}">
       ${umrahSection}
@@ -569,7 +578,7 @@ function renderWinners({ scroll = false } = {}) {
   const firstResult = matchingDays.length === 0 ? 0 : startIndex + 1;
   const lastResult = Math.min(startIndex + WINNER_ITEMS_PER_PAGE, matchingDays.length);
   const label = matchingDays.length === 1 ? "daily result" : "daily results";
-  winnerResultCount.textContent = `${firstResult}–${lastResult} of ${matchingDays.length} ${label} · Official results through December 5, 2026`;
+  winnerResultCount.textContent = `${firstResult}–${lastResult} of ${matchingDays.length} ${label} · Official results through December 6, 2026`;
   renderWinnerPagination(matchingDays.length === 0 ? 0 : totalPages);
 
   if (scroll) document.querySelector("#winners").scrollIntoView({ behavior: "smooth", block: "start" });
